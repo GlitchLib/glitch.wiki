@@ -4,8 +4,8 @@ Glitch Samples
 ### Core
 ```java
 Single<GlitchClient> client = GlitchClient.builder()
-		.clientId("fr681lv9fptltgo5r35nvqgczmgxap")
-		.clientSecret("n3z1sxsxkim7wkh8egv3ctcwif1jx3")
+		.clientId("<client_id>")
+		.clientSecret("<client_secret>")
 		.defaultScopes(Scope.CHAT_LOGIN)
 		.buildAsync();
 ```
