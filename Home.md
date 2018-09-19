@@ -22,11 +22,11 @@ Single<Credential> credential = client.map(c -> c.getCredentialManager()
 ### Chat
 
 ```java
-GlitchChat chat = client.flatMapSingle(client ->GlitchChat.builder(client)
+GlitchChat chat = client.flatMap(client -> GlitchChat.builder(client)
 				.botCredential("<access_token>", "<refresh_token>")
 				.joinChannel("ninja", "kingrichard")
 				.buildAsync())
-		.blockingSingle();
+		.blockingGet();
 ```
 
 #### Listen some messages
