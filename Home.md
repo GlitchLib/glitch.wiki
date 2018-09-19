@@ -34,3 +34,9 @@ GlitchChat chat = client.flatMap(client -> GlitchChat.builder(client)
 ```java
 chat.listenOn(OrdinalMessageEvent.class).subscribe(event -> System.out.println(event.getMessage()))
 ```
+
+#### Initialize connection
+
+```java
+chat.connect();
+```
